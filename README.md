@@ -1,4 +1,4 @@
-# LOOT — Biblioteca Pessoal de Jogo
+# LOOT — Biblioteca Pessoal de Jogos
 
 Projeto final da avaliação A3 da disciplina **Programação de Soluções Computacionais**, ministrada pelo **Prof. Lucas Santos**, na **Universidade Salvador (UNIFACS)**.
 
